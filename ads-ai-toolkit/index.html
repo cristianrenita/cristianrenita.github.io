@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ads-ai-toolkit</title>
+  <meta name="description" content="ads-ai-toolkit: an internal tool for auditing and reporting on Google Ads accounts.">
+  <style>
+    :root { --fg: #1d1d1f; --muted: #5f6368; --bg: #ffffff; --line: #e3e3e3; --link: #1a5fb4; }
+    @media (prefers-color-scheme: dark) {
+      :root { --fg: #e8e8e8; --muted: #a0a4a8; --bg: #161718; --line: #2c2e30; --link: #8ab4f8; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg);
+           font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 56px 24px 72px; }
+    h1 { font-size: 32px; line-height: 1.2; margin: 0 0 12px; }
+    h2 { font-size: 20px; margin: 40px 0 8px; }
+    p.lead { font-size: 18px; color: var(--muted); margin: 0 0 8px; }
+    ul { padding-left: 20px; }
+    li { margin: 6px 0; }
+    a { color: var(--link); }
+    footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
+             color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>ads-ai-toolkit</h1>
+  <p class="lead">An internal tool that helps a small team audit and report on the Google Ads
+    accounts they manage for their clients.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Reads data from Google Ads accounts that the signed-in user already has access to:
+      account and campaign structure, campaign settings, performance metrics, search terms,
+      conversion actions and assets.</li>
+    <li>Turns that data into account audits, performance reports, search-term reviews and
+      plans for new campaigns.</li>
+    <li>Works read-only by default. It does not change budgets, bids, campaigns or ads.</li>
+  </ul>
+
+  <h2>How sign-in works</h2>
+  <p>Each user signs in with their own Google account. The tool sees only the Google Ads
+    accounts that this Google account can already see, with the same permissions it has in
+    Google Ads.</p>
+
+  <h2>Who it is for</h2>
+  <p>ads-ai-toolkit is not a public product. It is used only by the team that operates it.</p>
+
+  <footer>
+    <a href="privacy.html">Privacy policy</a> ·
+    Contact: <a href="mailto:cristi.renita3@gmail.com">cristi.renita3@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
