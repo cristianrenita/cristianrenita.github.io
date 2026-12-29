@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ads-ai-toolkit</title>
-  <meta name="description" content="ads-ai-toolkit: an internal tool for auditing and reporting on Google Ads accounts.">
+  <meta name="description" content="ads-ai-toolkit: an internal tool for auditing, reporting on and updating Google Ads accounts.">
   <style>
     :root { --fg: #1d1d1f; --muted: #5f6368; --bg: #ffffff; --line: #e3e3e3; --link: #1a5fb4; }
     @media (prefers-color-scheme: dark) {
@@ -27,8 +27,8 @@
 <body>
 <main>
   <h1>ads-ai-toolkit</h1>
-  <p class="lead">An internal tool that helps a small team audit and report on the Google Ads
-    accounts they manage for their clients.</p>
+  <p class="lead">An internal tool that helps a small team audit, report on and update the Google
+    Ads accounts they manage for their clients.</p>
 
   <h2>What it does</h2>
   <ul>
@@ -37,7 +37,21 @@
       conversion actions and assets.</li>
     <li>Turns that data into account audits, performance reports, search-term reviews and
       plans for new campaigns.</li>
-    <li>Works read-only by default. It does not change budgets, bids, campaigns or ads.</li>
+    <li>Prepares changes that the user asks for, such as new texts and images in an asset group,
+      or pausing a campaign, and applies them after the user approves them.</li>
+  </ul>
+
+  <h2>How changes are approved</h2>
+  <ul>
+    <li>Nothing changes in a Google Ads account until the signed-in user approves it. The user
+      sees every change, before and after, on a separate page, and confirms with a fingerprint
+      or the computer's password.</li>
+    <li>Only the approved changes are applied. Then the tool reads the account again and reports
+      any difference.</li>
+    <li>The tool never deletes campaigns, ad groups or ads, and never changes billing, payments or
+      who has access to an account.</li>
+    <li>Reading and changing are two separate connections. Audits and reports use only the one
+      that reads.</li>
   </ul>
 
   <h2>How sign-in works</h2>

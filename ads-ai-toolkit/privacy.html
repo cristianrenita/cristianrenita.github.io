@@ -28,30 +28,38 @@
 <body>
 <main>
   <h1>Privacy policy</h1>
-  <p class="meta">ads-ai-toolkit · Effective 30 November 2026</p>
+  <p class="meta">ads-ai-toolkit · Effective 29 December 2026</p>
 
   <p>This policy explains what Google user data ads-ai-toolkit accesses, how it is used and
-    how it is protected. ads-ai-toolkit is an internal tool used by a small team to audit and
-    report on the Google Ads accounts they manage for their clients.</p>
+    how it is protected. ads-ai-toolkit is an internal tool used by a small team to audit,
+    report on and update the Google Ads accounts they manage for their clients.</p>
 
   <h2>Data we access</h2>
-  <p>When you sign in with Google, ads-ai-toolkit asks for one permission: access to your
-    Google Ads data (<code>https://www.googleapis.com/auth/adwords</code>). With it, the tool
-    reads data from the Google Ads accounts that your Google account can already access:</p>
+  <p>When you sign in with Google, ads-ai-toolkit asks for:</p>
+  <ul>
+    <li>your email address and basic profile, to check that you are one of the people allowed to
+      use the tool;</li>
+    <li>access to your Google Ads data
+      (<code>https://www.googleapis.com/auth/adwords</code>). Google has a single permission for
+      reading and changing Google Ads accounts.</li>
+  </ul>
+  <p>With this access, the tool reads data from the Google Ads accounts that your Google account
+    can already access:</p>
   <ul>
     <li>account, campaign, ad group, keyword and ad structure and settings;</li>
     <li>performance metrics such as impressions, clicks, cost and conversions;</li>
     <li>search terms, conversion actions and assets.</li>
   </ul>
+  <p>It can also change those accounts, only as described under
+    <a href="#changes-to-accounts">Changes to Google Ads accounts</a>.</p>
   <p>The tool does not request access to Gmail, Google Drive, contacts or any other Google
     service.</p>
 
   <h2>How we use the data</h2>
   <ul>
     <li>Only to produce what the signed-in user asks for: account audits, performance
-      reports, search-term reviews and plans for new campaigns.</li>
-    <li>The tool works read-only by default and does not change anything in a Google Ads
-      account.</li>
+      reports, search-term reviews, plans for new campaigns, and the changes that the user
+      approves.</li>
     <li>To produce the analysis, the data retrieved for a request is sent to the AI
       assistant used by the signed-in user, which processes it under its own terms.</li>
     <li>The data is not used to train AI models.</li>
@@ -59,19 +67,42 @@
       sold.</li>
   </ul>
 
-  <h2>Storage and security</h2>
+  <h2 id="changes-to-accounts">Changes to Google Ads accounts</h2>
   <ul>
-    <li>Google Ads data is fetched when a request is made. The tool does not keep its own
-      copy of it.</li>
-    <li>Audits and reports are saved by the signed-in user in their own files.</li>
-    <li>Sign-in tokens are kept only so that you stay signed in. They are stored in the
-      infrastructure that runs the tool and are never stored in source code.</li>
+    <li>The tool changes an account only when the signed-in user asks for it and approves the exact
+      changes on a separate page, with a fingerprint or the computer's password.</li>
+    <li>A plan is applied only once, within 24 hours after it was made. If the account changed in
+      the meantime, nothing is applied.</li>
+    <li>The tool never deletes campaigns, ad groups or ads, and never changes billing, payments or
+      who has access to an account.</li>
+    <li>The changes are made with your Google account's permissions.</li>
+  </ul>
+
+  <h2>Storage and security</h2>
+  <p>The tool runs on Google Cloud, in the European Union.</p>
+  <ul>
+    <li><strong>Audits and reports:</strong> the data is fetched when a request is made, and the
+      tool does not keep its own copy. The results are saved by the signed-in user in their own
+      files.</li>
+    <li><strong>Plans of changes:</strong> the tool keeps the changes, the values they replace, the
+      account's name and ID, your email address, and the approval and its result. A plan is deleted
+      about a month after it was made.</li>
+    <li><strong>Images added to a plan:</strong> deleted when the plan ends, and after 2 days at the
+      latest. The images used by the plan stay in your Google Ads account.</li>
+    <li><strong>Your approval key (passkey):</strong> the tool keeps only its public part, where it
+      is saved and when it was added, until you replace it or ask us to delete it. Your fingerprint
+      and your password never leave your computer.</li>
+    <li><strong>Sign-in tokens:</strong> kept only so that you stay signed in, encrypted, and never
+      stored in source code.</li>
+    <li><strong>Technical logs</strong> of the servers, such as the time and the network address of
+      a request: kept for 30 days.</li>
   </ul>
 
   <h2>Sharing</h2>
   <p>Google user data is not shared with anyone except as described above: the AI assistant
     that produces the analysis, and the members of the team who work on the same client
-    account.</p>
+    account. Google Cloud hosts the tool and stores the data listed under
+    <em>Storage and security</em>.</p>
 
   <h2>Google API Services User Data Policy</h2>
   <p>ads-ai-toolkit's use and transfer of information received from Google APIs adheres to the
@@ -81,11 +112,15 @@
   <h2>Your choices</h2>
   <p>You can remove ads-ai-toolkit's access to your Google account at any time from
     <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
-    After that, the tool can no longer read your Google Ads data.</p>
+    After that, the tool can no longer read or change your Google Ads accounts. To have your plans,
+    your approval key or your sign-in deleted sooner, write to the address below.</p>
 
   <h2>Changes</h2>
   <p>If this policy changes, the new version is published on this page with a new effective
-    date.</p>
+    date. If we change how we use your Google data, we tell you and ask for your agreement
+    first.</p>
+  <p>29 December 2026: added the changes that you approve, what is stored for them, and the sign-in
+    details.</p>
 
   <h2>Contact</h2>
   <p>Questions about this policy: <a href="mailto:cristi.renita3@gmail.com">cristi.renita3@gmail.com</a></p>
